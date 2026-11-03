@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Trivia (Almost Jeopardy)",
+    "location": "Bellwoods Brewery",
+    "weekly": "Monday 19:00",
+    "url": "",
+    "notes": "Free, first come first serve"
+  },
+  {
+    "title": "Trivia",
+    "location": "The Rhino",
+    "weekly": "Monday 20:00",
+    "url": "",
+    "notes": "No cover charge"
+  },
+  {
+    "title": "Open Mic",
+    "location": "Bar Cathedral",
+    "weekly": "Monday 20:30",
+    "url": "",
+    "notes": "FREE ENTRY - Sign up at 8:30pm"
+  },
+  {
+    "title": "School Nights",
+    "location": "Drake Underground",
+    "monthly": "last Monday 21:00",
+    "url": "",
+    "notes": "Last Monday of the month - FREE with RSVP"
+  },
+  {
+    "title": "Open Mic (Big Fam Jam)",
+    "location": "Supermarket Bar & Variety",
+    "weekly": "Tuesday 21:00",
+    "url": "",
+    "notes": "Funk open mic/workshop series, pay-what-you-can"
+  },
+  {
+    "title": "Swing Dance Lessons",
+    "location": "DROM Taberna",
+    "weekly": "Tuesday 20:00",
+    "url": "",
+    "notes": "All levels welcome. Live band 9-11pm after lessons."
+  },
+  {
+    "title": "Trivia",
+    "location": "Sneaky Dee's",
+    "weekly": "Wednesday 18:00",
+    "url": "",
+    "notes": "Another Round Trivia - no cover"
+  },
+  {
+    "title": "Scrabble",
+    "location": "Grocery Coffee Inc.",
+    "weekly": "Wednesday 13:00",
+    "url": "",
+    "notes": "Drop-in scrabble games - free"
+  },
+  {
+    "title": "Open Mic",
+    "location": "Clinton's",
+    "weekly": "Wednesday 19:00",
+    "url": "",
+    "notes": "No cover charge"
+  },
+  {
+    "title": "DJ Set (Secret Society)",
+    "location": "Black Sheep Irish Cocktail Bar",
+    "weekly": "Wednesday 20:00",
+    "url": "",
+    "notes": "House music dance party - Secret Society Sessions. Free entry."
+  },
+  {
+    "title": "Render.File",
+    "location": "Wenona Lodge",
+    "biweekly": "Wednesday 20:00",
+    "since": "2026-04-08",
+    "url": "",
+    "notes": "Every 2nd Wednesday. Venue opens 7pm - call for details: (647) 344-6444"
+  },
+  {
+    "title": "Trivia",
+    "location": "The Fortunate Fox",
+    "weekly": "Thursday 19:00",
+    "url": "",
+    "notes": "Question Everything Trivia - ticket includes $10 welcome cocktail"
+  },
+  {
+    "title": "Live Band Karaoke",
+    "location": "Handlebar",
+    "weekly": "Thursday 21:00",
+    "url": "",
+    "notes": "No cover charge"
+  },
+  {
+    "title": "Karaoke",
+    "location": "The Monarch",
+    "weekly": "Thursday 22:00",
+    "url": "",
+    "notes": "Thursday Karaoke with Steve-Oh - includes drink"
+  },
+  {
+    "title": "Disco",
+    "location": "The Piston",
+    "weekly": "Friday 22:00",
+    "url": "",
+    "notes": "Wax Candy Friday Night Disco - $10 cover at 10pm"
+  },
+  {
+    "title": "Jazz",
+    "location": "La Rev Cocina & Cantina",
+    "weekly": "Saturday 17:30",
+    "url": "",
+    "notes": "Jazz In the Junction - suggested donation $10+/person"
+  },
+  {
+    "title": "Doghouse Orchestra",
+    "location": "Cameron House",
+    "weekly": "Sunday 22:00",
+    "url": "",
+    "notes": "8-piece gospel/jazz/funk ensemble. Cash only at venue."
+  }
+]

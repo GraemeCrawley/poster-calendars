@@ -1,0 +1,49 @@
+{
+  "sources": [
+    {
+      "id": "revue-cinema",
+      "name": "Revue Cinema",
+      "label": "Revue",
+      "color": "#f85040",
+      "connector": "revue",
+      "url": "https://revuecinema.ca/calendar/",
+      "tz": "America/Toronto",
+      "enabled": true
+    },
+    {
+      "id": "drom-taberna",
+      "name": "DROM Taberna",
+      "label": "DROM",
+      "color": "#e7b213",
+      "connector": "drom",
+      "url": "https://www.dromtaberna.com/",
+      "tz": "America/Toronto",
+      "enabled": true
+    },
+    {
+      "id": "hotdocs-cinema",
+      "name": "Hot Docs Cinema",
+      "label": "Hot Docs",
+      "color": "#727a00",
+      "connector": "hotdocs",
+      "url": "https://boxoffice.hotdocs.ca/websales/pages/list.aspx?cp242=KenticoInclude&epguid=a2104450-7e47-4369-a17d-c247570c3939",
+      "tz": "America/Toronto",
+      "enabled": true
+    },
+    {
+      "id": "regulars",
+      "name": "Regulars",
+      "label": "Regulars",
+      "color": "#818cf8",
+      "connector": "regulars",
+      "url": "",
+      "tz": "America/Toronto",
+      "enabled": true
+    }
+  ],
+  "viewer": {
+    "rotateSeconds": 300,
+    "tz": "America/Toronto",
+    "windowDays": 60
+  }
+}

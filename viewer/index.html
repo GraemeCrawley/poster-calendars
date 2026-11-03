@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Posters" />
+  <title>Events Calendars</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./style.css?v=responsive1" />
+</head>
+<body>
+  <div id="app" class="app">
+    <header class="header">
+      <div class="left">
+        <div class="source" id="source">Loading…</div>
+        <div class="legend" id="legend" aria-label="Legend"></div>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="grid" id="grid"></div>
+    </main>
+
+    <footer class="footer">
+      <div id="status" class="status"></div>
+      <div class="updated" id="updated"></div>
+    </footer>
+  </div>
+
+  <script type="module" src="./app.js?v=f085555g-3"></script>
+  <script>
+    if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js");
+  </script>
+</body>
+</html>

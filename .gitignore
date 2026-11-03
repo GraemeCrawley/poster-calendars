@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+logs/
+.env
+.venv/
+.claude/
+
+# Per-machine config and ops (not part of the open-source project)
+config/local.json
+output/
+viewer/output/
+backups/
+backup-output.sh
+logrotate.conf
+CLAUDE.md
+docs/.comments/
+.playwright-mcp/
