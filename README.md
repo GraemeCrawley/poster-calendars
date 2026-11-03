@@ -6,6 +6,18 @@ the next 15 days as a grid, rotating between venues every few minutes.
 It was built for a Raspberry Pi kiosk screen, and it also works as a phone
 home-screen app.
 
+![Calendar view on a desktop screen, showing Revue Cinema's next 15 days](docs/screenshots/desktop.png)
+
+<p>
+  <img src="docs/screenshots/phone.png" width="260" alt="The same calendar on a phone">
+  &nbsp;
+  <img src="docs/screenshots/desktop-combined.png" width="540" alt="Two venues shown together, each in its own colour">
+</p>
+
+*Left: the phone view. Right: tap venue chips to show several venues at once,
+each in its own colour. Otherwise the display rotates to the next venue every
+5 minutes.*
+
 Included connectors (all Toronto):
 
 | Connector | Source |
